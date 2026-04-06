@@ -1,0 +1,343 @@
+/* Navbar */
+.navbar {
+  background-color: #756AB6;  
+}
+
+/* Navbar brand styling */
+.navbar-brand img {
+  max-height: 89px;
+ 
+  width: 81px;
+}
+/* Adjust logo size on smaller devices */
+@media (max-width: 768px) {
+  .navbar-brand img {
+    max-height: 84px;
+    width: 76px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-brand img {
+    max-height: 83px;
+    width: 70px;
+  }
+}
+
+/* Navbar links styling */
+.nav-link {
+  color: white !important;
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+/* Hover effect for links */
+.nav-link:hover {
+  color: #D0CDE1 !important; /* Lighter shade of the base color */
+}
+
+/* Padding and centering the navbar items */
+.navbar-nav .nav-item {
+  padding: 0 10px;
+}
+
+/* Responsive design */
+.navbar-collapse {
+  justify-content: right;
+}
+
+@media (max-width: 991px) {
+  .navbar-nav .nav-item {
+      padding: 0 5px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-brand {
+      font-size: 1.2rem;
+  }
+
+  .nav-link {
+      font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar-brand {
+      font-size: 1rem;
+  }
+
+  .nav-link {
+      font-size: 0.9rem;
+  }
+}
+.img-container{
+    background-image: url(../image/kids.png);
+    width: 100%;
+    height: 450px!important;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+  }
+  .info-section {
+    background-color: #AC87C5;
+  
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    margin-top: 0px;
+    text-align: center;
+    font-weight: 500;
+    text-transform: capitalize;
+
+}
+.info-section p{
+    font-size: large;
+}
+.info-section h2{
+    color: white;
+}
+.features-list {
+  list-style-type: none; /* Remove default list styling */
+  padding-left: 12px; /* Keep minimal padding */
+  margin: 0; /* Reset margins */
+}
+
+.features-list li {
+  margin-bottom: 10px; /* Spacing between list items */
+  font-size: 1.1rem; /* Adjust font size */
+}
+
+.features-section {
+  background-color: #C8A1E0;
+  text-align: justify;
+  font-size: larger;
+  font-weight: 500;
+  padding: 20px; /* Add padding for spacing */
+  height: auto; /* Make height flexible */
+  text-transform: capitalize;
+}
+
+/* Styling for the heading */
+.features-section h2 {
+  color: white;
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .features-section {
+      padding: 15px; /* Reduce padding */
+      font-size: 1rem; /* Reduce font size for smaller screens */
+  }
+
+  .features-section h2 {
+      font-size: 1.5rem; /* Adjust heading size */
+  }
+
+  .features-list li {
+      font-size: 1rem; /* Adjust list item font size */
+  }
+}
+
+@media (max-width: 480px) {
+  .features-section {
+      padding: 10px;
+      text-align: left; /* Change text alignment to left for smaller screens */
+      font-size: 0.9rem; /* Further reduce font size */
+  }
+
+  .features-section h2 {
+      font-size: 1.2rem; /* Smaller heading size */
+  }
+
+  .features-list li {
+      font-size: 0.9rem;
+      margin-bottom: 8px;
+  }
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  perspective: 1000px; /* Create 3D space */
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+ 
+}
+
+.card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.card-front {
+  background-color: #eae7f5;
+  border: 1px solid #ddd;
+}
+
+.card-front img {
+  width: 100%;
+  height: 30vh; /* Ensure it covers the card */
+  object-fit: cover; /* Ensures the image fits within the card without distortion */
+  
+}
+
+.card-front h3 {
+  font-size: 1.2em;
+}
+
+.card-back {
+  background-color: #8B45A2;
+  color: white;
+  transform: rotateY(180deg);
+  text-align: center;
+}
+
+.card-back p {
+  font-size: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .card-inner {
+    height: 250px;
+  }
+
+  .card-front h3, .card-back p {
+    font-size: 1rem;
+  }
+  .card-front img{
+         width: 100%;
+      height: 160px;
+      object-fit: cover;
+      
+  
+  }
+} 
+
+ @media (max-width: 480px) {
+  .card-inner {
+    height: 200px;
+  }
+
+  .card-front h3, .card-back p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .card-container {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px; 
+  }
+.card-inner{
+  height: 220px;
+}
+
+}
+
+/* Purple Theme Toast Styling */
+
+/* No changes to the purple-toast design */
+
+.toast-container {
+  z-index: 9999; /* Ensure it's above other elements */
+}
+
+.purple-toast {
+  background-color: #6a0dad; /* Dark Purple */
+  color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.purple-toast-header {
+  background-color: #a64ca6; /* Lighter Purple */
+  color: #ffffff;
+  border-bottom: 1px solid #f0e6ff;
+}
+
+.purple-toast-body {
+  background-color: #6a0dad; /* Dark Purple */
+  color: #f0e6ff; /* Light purple text */
+}
+
+.purple-toast .btn-close {
+  filter: invert(1); /* Invert color to make the close button white */
+}
+
+.purple-toast .btn-close:hover {
+  filter: invert(0.8); /* Slightly dim the close button on hover */
+}
+.franchise-section {
+  background-color: #eae7f5; /* Light purple background */
+  padding: 50px 0;
+}
+.franchise-heading {
+  color: #6a0dad; /* Dark Purple */
+  font-weight: bold;
+  margin-top: 28px
+}
+.franchise-list {
+  color: #333;
+}
+.image-container img {
+  max-width: 100%;
+  border-radius: 0px;
+}
+
+.purple-modal {
+  background-color: #6f42c1; /* Dark purple background */
+  color: black; /* Text color */
+}
+
+.purple-modal .form-label {
+  color: black; /* Label color */
+}
+
+.purple-modal .form-control {
+  background-color: #eae7f5; /* Slightly darker purple for input fields */
+  border: 1px solid #6f42c1; /* Border color */
+  color: black; /* Text color inside input */
+}
+
+.purple-modal .form-control:focus {
+  background-color: #eae7f5; /* Maintain input color on focus */
+  border-color: #4b2e7b; /* Darker border color on focus */
+  box-shadow: none; /* Remove default shadow */
+}
+
+.purple-modal .btn-light {
+  background-color: #e2d1f0; /* Light button background */
+  color: #6f42c1; /* Button text color */
+}
+
+.purple-modal .btn-light:hover {
+  background-color: #d1c4e9; /* Change button color on hover */
+}
